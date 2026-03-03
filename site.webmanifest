@@ -1,0 +1,14 @@
+{
+  "name": "Mathematronics",
+  "short_name": "Mathtronic",
+  "description": "Interactive Mathematical Animation Visualizer",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d1a",
+  "theme_color": "#090d1a",
+  "orientation": "landscape",
+  "icons": [
+    { "src": "/pwa-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/pwa-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

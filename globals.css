@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  :root {
+    --accent: #6366f1;
+    --accent2: #818cf8;
+    --cyan: #22d3ee;
+    --amber: #f59e0b;
+    --green: #10b981;
+    --rose: #f43f5e;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    background: #090d1a;
+    color: #f1f5f9;
+    font-family: 'Sora', sans-serif;
+    overflow: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  html.light body { background: #f8fafc; color: #0f172a; }
+  ::-webkit-scrollbar { width: 4px; height: 4px; }
+  ::-webkit-scrollbar-track { background: #111827; }
+  ::-webkit-scrollbar-thumb { background: #243049; border-radius: 9999px; }
+  ::-webkit-scrollbar-thumb:hover { background: #6366f1; }
+}
+
+@layer components {
+  .glass {
+    background: rgba(17,24,39,0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+  .btn-primary {
+    display: flex; align-items: center; gap: 8px;
+    padding: 8px 16px; border-radius: 8px;
+    background: #4f46e5; color: white; font-size: 14px; font-weight: 500;
+    border: none; cursor: pointer; transition: all 200ms ease;
+    outline: none;
+  }
+  .btn-primary:hover { background: #6366f1; box-shadow: 0 0 20px rgba(99,102,241,0.4); }
+  .btn-ghost {
+    display: flex; align-items: center; gap: 8px;
+    padding: 8px 12px; border-radius: 8px;
+    background: transparent; color: #94a3b8; font-size: 14px; font-weight: 500;
+    border: none; cursor: pointer; transition: all 150ms ease;
+  }
+  .btn-ghost:hover { color: #f1f5f9; background: rgba(255,255,255,0.05); }
+  .btn-icon {
+    display: flex; align-items: center; justify-content: center;
+    width: 32px; height: 32px; border-radius: 8px;
+    background: transparent; color: #94a3b8; border: none; cursor: pointer;
+    transition: all 150ms ease;
+  }
+  .btn-icon:hover { color: #f1f5f9; background: rgba(255,255,255,0.05); }
+  .input-equation {
+    width: 100%; padding: 12px 16px; border-radius: 12px;
+    background: #1a2235; border: 1px solid #243049;
+    color: #f1f5f9; font-family: 'JetBrains Mono', monospace; font-size: 14px;
+    outline: none; transition: all 200ms ease;
+  }
+  .input-equation::placeholder { color: #475569; }
+  .input-equation:focus { border-color: #6366f1; box-shadow: 0 0 0 3px rgba(99,102,241,0.15); }
+  .panel-section {
+    padding: 16px; border-radius: 12px;
+    background: #111827; border: 1px solid #1e293b;
+  }
+  .label-sm {
+    font-size: 11px; font-weight: 600; color: #64748b;
+    text-transform: uppercase; letter-spacing: 0.08em;
+  }
+  .text-gradient {
+    background: linear-gradient(135deg, #818cf8, #22d3ee);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+/* Light mode overrides */
+html.light .glass { background: rgba(255,255,255,0.8); border-color: rgba(0,0,0,0.08); }
+html.light .input-equation { background: #ffffff; border-color: #e2e8f0; color: #0f172a; }
+html.light .panel-section { background: #ffffff; border-color: #e2e8f0; }
+html.light .btn-ghost { color: #64748b; }
+html.light .btn-ghost:hover { color: #0f172a; background: rgba(0,0,0,0.04); }
+html.light .btn-icon { color: #64748b; }
+html.light .btn-icon:hover { color: #0f172a; background: rgba(0,0,0,0.04); }
+html.light ::-webkit-scrollbar-track { background: #f1f5f9; }
+html.light ::-webkit-scrollbar-thumb { background: #cbd5e1; }
+
+canvas.graph-canvas { cursor: crosshair; }
+canvas.graph-canvas.panning { cursor: grabbing; }

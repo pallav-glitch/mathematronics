@@ -1,0 +1,30 @@
+{
+  "name": "mathematronics",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Professional math visual animation tool",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "mathjs": "^12.4.1",
+    "katex": "^0.16.10",
+    "framer-motion": "^11.0.8",
+    "zustand": "^4.5.2",
+    "react-hot-toast": "^2.4.1",
+    "html2canvas": "^1.4.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.18",
+    "postcss": "^8.4.35",
+    "tailwindcss": "^3.4.1",
+    "vite": "^5.1.6",
+    "vite-plugin-pwa": "^0.19.2"
+  }
+}
